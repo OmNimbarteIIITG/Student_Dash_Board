@@ -10,6 +10,8 @@ import unconscious from "../../assets/images/unconcious.png";
 import heart from "../../assets/images/heart.png";
 import choking from "../../assets/images/choking.png";
 import poisoning from "../../assets/images/poisoning.png";
+import Ambulance from "../../assets/images/Ambulance.png";
+import bloodbank from "../../assets/images/blood_bank.png";
 
 export default function FirstAid() {
   return (
@@ -34,10 +36,25 @@ export default function FirstAid() {
 
       {/* ================= MAIN ================= */}
       <div className="main">
-        <div className="section-header">
-          <h2>Emergency First Aid</h2>
-          <p>Select a situation to get immediate life-saving guidance</p>
+        <div className="emergency-bar">
+
+          <a className="quick-action left" href="#" aria-label="Get Blood">
+            <img src={bloodbank} alt="Blood Bank" />
+            <span>Get Blood</span>
+          </a>
+
+          <div className="emergency-text">
+            <h2>Emergency First Aid</h2>
+            <p>Select a situation to get immediate life-saving guidance</p>
+          </div>
+
+          <a className="quick-action right" href="#" aria-label="Call Ambulance">
+            <img src={Ambulance} alt="Ambulance" />
+            <span>Call Ambulance</span>
+          </a>
+
         </div>
+
 
         <div className="gridb">
           <FirstAidCard
