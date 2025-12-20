@@ -1,4 +1,5 @@
 import "./FirstAid.css";
+import { Link } from "react-router-dom";
 
 // images
 import logo from "../../assets/images/logo.png";
@@ -14,9 +15,6 @@ import Ambulance from "../../assets/images/Ambulance.png";
 import bloodbank from "../../assets/images/blood_bank.png";
 
 ///////////////////////////////////////////////////////////////
-
-import road from "../../components/first_aid/road.html";
-
 
 export default function FirstAid() {
   return (
@@ -65,7 +63,7 @@ export default function FirstAid() {
           <FirstAidCard
             img={roadAcc}
             title="Road Accident"
-            link=""
+            link="/first-aid/road-accident"
           />
 
           <FirstAidCard
@@ -125,12 +123,9 @@ export default function FirstAid() {
 function FirstAidCard({ img, title, link }) {
   return (
     <div className="boxes">
-      <div className="bimg">
-        {/* Image is clickable – same as HTML */}
-        <a href={link}>
-          <img src={img} alt={title} />
-        </a>
-      </div>
+      <Link to={link} className="bimg">
+        <img src={img} alt={title} />
+      </Link>
 
       <div className="b_desc">
         <div className="namehead">{title}</div>
@@ -139,3 +134,4 @@ function FirstAidCard({ img, title, link }) {
     </div>
   );
 }
+
