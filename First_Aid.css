@@ -58,8 +58,62 @@ a{
 /* <!-- <-------------------------------------------------------------------------- -->
 <!-- <-------------------------------------------------------------------------- --> */
 .main{
-    margin-top: 10px;
-    padding: 20px 40px;
+    margin-top: 20px;
+    width: 100%;
     background-color: #ffffff;
-    overflow-y: auto;
+    display: flex;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.boxes {
+    width: 225px;
+    height: 250px;
+    border-radius: 22px;
+    /* border: 2px solid rgba(5, 33, 81, 0.964); */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* 🔥 IMPORTANT */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+.bimg {
+    width: 100%;
+    height: 60%; /* proportional height */
+}
+.bimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.b_desc {
+    height: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgba(5, 33, 81, 0.964);
+}
+
+
+.gridb{
+    width: 100%;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4×2 on desktop */
+    gap: 0;
+    justify-items: center;
+    /* column-gap: 60px;  */
+    row-gap: 50px;
+}
+@media (max-width: 900px) {
+    .gridb {
+        grid-template-columns: repeat(2, 1fr); /* 2×4 on tablets */
+    }
+}
+
+@media (max-width: 500px) {
+    .gridb {
+        grid-template-columns: 1fr; /* 1×8 on mobile */
+    }
 }
