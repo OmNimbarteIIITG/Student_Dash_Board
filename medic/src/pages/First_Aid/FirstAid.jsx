@@ -13,6 +13,11 @@ import poisoning from "../../assets/images/poisoning.png";
 import Ambulance from "../../assets/images/Ambulance.png";
 import bloodbank from "../../assets/images/blood_bank.png";
 
+///////////////////////////////////////////////////////////////
+
+import road from "../../components/first_aid/road.html";
+
+
 export default function FirstAid() {
   return (
     <div className="page">
@@ -60,7 +65,7 @@ export default function FirstAid() {
           <FirstAidCard
             img={roadAcc}
             title="Road Accident"
-            link="/first-aid/road-accident"
+            link=""
           />
 
           <FirstAidCard
