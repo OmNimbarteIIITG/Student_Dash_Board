@@ -10,6 +10,7 @@ import SnakeBite from "./pages/First_Aid/SnakeBite";
 import RoadAccident from "./pages/First_Aid/RoadAccident";
 import Choking from "./pages/First_Aid/Choking";
 import Poisoning from "./pages/First_Aid/Poisoning";
+import Ambulance from "./pages/Ambulance/Ambulance";
 
 export default function App() {
   return (
@@ -26,6 +27,10 @@ export default function App() {
       <Route path="/first-aid/road-accident" element={<RoadAccident />} />
       <Route path="/first-aid/choking" element={<Choking />} />
       <Route path="/first-aid/poisoning" element={<Poisoning />} />
+
+      {/* Ambulance Page */}
+      <Route path="/ambulance" element={<Ambulance />} />
+
+
     </Routes>
-  );
-}
+  );}
