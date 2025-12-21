@@ -6,7 +6,7 @@
   --text-dark: #1f2933;
   --text-muted: #6b7280;
   --card-bg: #ffffff;
-  --page-bg: #f7f9fc;
+  --page-bg: #def3ff;
 }
 
 /* ================= GLOBAL ================= */
@@ -55,6 +55,7 @@ a {
   display: flex;
   align-items: center;
   gap: 15px;
+  padding-right: 100px;
 }
 
 .logo img {
@@ -64,13 +65,20 @@ a {
   object-fit: cover;
 }
 
+.name{
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+}
+
 .n1 h1 {
   font-size: 26px;
   font-weight: 700;
 }
 
 .n2 {
-  font-size: 18px;
+  font-size: 16x;
   color: var(--text-muted);
 }
 

@@ -51,11 +51,15 @@ export default function FirstAid() {
             <p>Select a situation to get immediate life-saving guidance</p>
           </div>
 
-          <a className="quick-action right" href="#" aria-label="Call Ambulance">
+          <Link
+            to="/ambulance"
+            className="quick-action right"
+            aria-label="Call Ambulance"
+          >
             <img src={Ambulance} alt="Ambulance" />
             <span>Call Ambulance</span>
-          </a>
-
+          </Link>
+          
         </div>
 
 
