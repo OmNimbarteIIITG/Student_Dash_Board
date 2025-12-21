@@ -1,10 +1,20 @@
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import "./FirstAidCommon.css";
 
 export default function AidTemplate({ title, steps, accent = "" }) {
+  const navigate = useNavigate();
+
   return (
     <div className={`aid-container ${accent}`}>
-      <Link to="/" className="aid-back">⬅ Back</Link>
+      
+      {/* Back Button */}
+      <button
+        className="aid-back"
+        onClick={() => navigate(-1)}
+        aria-label="Go back"
+      >
+        ← Back
+      </button>
 
       <h1 className="aid-title">{title}</h1>
 
@@ -15,7 +25,7 @@ export default function AidTemplate({ title, steps, accent = "" }) {
       <ul className="aid-steps">
         {steps.map((step, index) => (
           <li key={index} className="aid-step">
-            <span>{index + 1}</span>
+            <span className="aid-step-number">{index + 1}</span>
             <p>{step}</p>
           </li>
         ))}

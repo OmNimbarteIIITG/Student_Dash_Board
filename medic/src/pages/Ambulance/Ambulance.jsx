@@ -114,7 +114,7 @@ export default function FirstAid() {
 {/* ====================  Footer  ===================== */}
 
       <div className="footer">
-              © 2025 First Aid Assistance. Developed by Team Turbo Techies. All rights
+              © 2025 Ambulance Service. Developed by Team Turbo Techies. All rights
               reserved.
       </div>
     {/* ====================  Footer Ends ===================== */}
