@@ -11,6 +11,10 @@ import RoadAccident from "./pages/First_Aid/RoadAccident";
 import Choking from "./pages/First_Aid/Choking";
 import Poisoning from "./pages/First_Aid/Poisoning";
 import Ambulance from "./pages/Ambulance/Ambulance";
+import BloodBank from "./pages/BloodBank/BloodBank";
+
+
+import "./App.css";
 
 export default function App() {
   return (
@@ -31,6 +35,11 @@ export default function App() {
       {/* Ambulance Page */}
       <Route path="/ambulance" element={<Ambulance />} />
 
+      {/* Blood Bank Page */}
+      <Route path="/bloodbank" element={<BloodBank />} />
+
+      <Route path="*" element={<div className="error_box"><h2 className="error">404: Page Not Found</h2></div>} />
 
     </Routes>
-  );}
+  );
+}

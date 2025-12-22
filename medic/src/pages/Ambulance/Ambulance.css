@@ -9,7 +9,7 @@
     --emergency-bg: #ff4d4d;
     --emergency-border: #cc0000;
     --emergency-text: #ffffff;
-    }
+}
 
 *{
     margin: 0;
@@ -101,6 +101,10 @@
     width: 100%;
     margin-bottom: 10px;
   }
+}
+
+.loc2 img{
+    width: 50px;
 }
 
 

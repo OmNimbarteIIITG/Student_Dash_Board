@@ -4,12 +4,9 @@ import { Link } from "react-router-dom";
 // images
 
 import logo from "../../assets/images/logo.png";
-import Ambulance from "../../assets/images/Ambulance.png";
-import bloodbank from "../../assets/images/blood_bank.png";
-import { FiMapPin, FiPhoneCall } from "react-icons/fi";
 import "./Ambulance.css";
 import location from "../../assets/images/location.png";
-import call from "../../assets/images/call.svg";
+import call from "../../assets/images/call.png";
 import bus from "../../assets/images/road_acc.png";
 
 export default function FirstAid() {
@@ -45,11 +42,11 @@ export default function FirstAid() {
                     </Link>
                 </div>
 
-                <div className="eme2 call">
-                    <Link to="#" onClick={() => alert("Calling Ambulance...")}>
+                <div className="eme2 call loc2">
+                    <a href="tel:112">
                       <img src={call} alt="Call" />
                       <span>Call Ambulance</span>
-                  </Link>
+                    </a>
                 </div>
 
             </div>

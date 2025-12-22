@@ -41,10 +41,14 @@ export default function FirstAid() {
       <div className="main">
         <div className="emergency-bar">
 
-          <a className="quick-action left" href="#" aria-label="Get Blood">
+          <Link
+            to="/BloodBank"
+            className="quick-action left"
+            aria-label="Get Blood"
+          >
             <img src={bloodbank} alt="Blood Bank" />
             <span>Get Blood</span>
-          </a>
+          </Link>
 
           <div className="emergency-text">
             <h2>Emergency First Aid</h2>
