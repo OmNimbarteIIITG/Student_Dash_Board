@@ -1,3 +1,4 @@
+/* ================= ROOT VARIABLES ================= */
 :root {
     --primary-blue: #0b3c6f;
     --secondary-blue: #eaf2fb;
@@ -11,15 +12,16 @@
     --emergency-text: #ffffff;
 }
 
+/* ================= GLOBAL RESET ================= */
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Manrope", sans-serif;
     /* background: #def6ff; */
-    
 }
 
+/* ================= EMERGENCY BAR ================= */
 .emergency-bar3 {
   /* position: fixed;
   top: 20px;
@@ -32,41 +34,35 @@
   justify-content: space-around;
   gap: 20px;
   margin: 10px;
-  /* background-color: var(--emergency-bg); */
   padding: 15px;
   border-radius: 18px;
-  /* border: 2px solid var(--emergency-border); */
   box-shadow: 5px 10px 30px rgba(0, 0, 0, 0.20);
-
 }
+
 .emergency-bar3 a {
   display: flex;
   align-items: center;
   gap: 4px;
-
   text-decoration: none;
   color: var(--emergency-text);
-
   font-weight: 500;
   font-size: 15px;
 }
 
+/* ================= EMERGENCY BUTTON ================= */
 .eme3{
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    /* background-color: var(--emergency-bg); */
     border-radius: 25px;
     padding: 10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
     color: #ffffff;
     font-weight: 600;
     width: 400px;
     height: 50px;
 }
+
 .eme3 span{
     color: #ffffff;
     font-weight: 500;
@@ -74,27 +70,29 @@
     padding: 4px;
 }
 
-.loc{
-    border-radius: 12px;
-    background: linear-gradient(90deg, #4f8bda 50%, #6aa4e7 100%);
-}
 .eme3 img{
     width: 40px;
     height: 40px;
     color: #ffffff;
 }
 
+/* ================= LOCATION BUTTON ================= */
+.loc{
+    border-radius: 12px;
+    background: linear-gradient(90deg, #4f8bda 50%, #6aa4e7 100%);
+}
+
 .loc3 img{
     width: 50px;
 }
 
+/* ================= EMERGENCY CALL BUTTON ================= */
 .call{
     border-radius: 12px;
     background: linear-gradient(90deg, #cb4949f3 50%, #ff6f6f 100%);
 }
 
-
-
+/* ================= EMERGENCY BAR RESPONSIVE ================= */
 @media (max-width: 768px) {
   .emergency-bar3 {
     flex-direction: column;
@@ -108,19 +106,19 @@
   }
 }
 
-
-/* ////////////////////////////////////////////////////////// */
-/* BloodBank List Styles */
+/* ============================================================ */
+/* ================= BLOODBANK CONTENT ======================== */
+/* ============================================================ */
 
 .bloodbank-content{
     padding: 20px;
     width: 1200px;
     margin-top: 0px;
     display: flex;
-
     flex-direction: column;
 }
 
+/* ================= BLOODBANK HEADER ================= */
 .bloodbank-cont-head{
     margin-bottom: 20px;
     color: #132638;
@@ -128,6 +126,7 @@
     justify-content: center;
 }
 
+/* ================= BLOODBANK CARD ================= */
 .bloodbank-card-pro {
   display: flex;
   align-items: center;
@@ -139,24 +138,25 @@
   gap: 10px;
   padding-right: 20px;
 }
+
 .bloodbank-card-pro:hover {
     transform: translateY(-2px);
     box-shadow: 8px 22px 25px rgba(0,0,0,0.3);
     cursor: pointer;
 }
 
-/* Image */
+/* ================= BLOODBANK IMAGE ================= */
 .bloodbank-img {
-    background: linear-gradient(135deg, #d5e6ff, #e6efff);
+  background: linear-gradient(135deg, #d5e6ff, #e6efff);
   width: 170px;
   height: 100px;
   flex-shrink: 0;
   display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 18px;
-    border-top-right-radius: 0px;
-    border-bottom-right-radius: 0px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 18px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
 }
 
 .bloodbank-img img {
@@ -167,7 +167,7 @@
   background: linear-gradient(135deg, #d5e6ff, #e6efff);
 }
 
-/* Info */
+/* ================= BLOODBANK INFO ================= */
 .bloodbank-info {
   flex: 1;
 }
@@ -185,6 +185,7 @@
   color: #1f2933;
 }
 
+/* ================= STOCK STATUS ================= */
 .stock {
   font-weight: 600;
   font-size: 14px;
@@ -193,21 +194,11 @@
   display: inline-block;
 }
 
-.stock.available {
-  color: #ffffff;
-  background: #5dc28e;
-}
+.stock.available { background: #5dc28e; color: #ffffff; }
+.stock.low       { background: #ff6f00e3; color: #ffffff; }
+.stock.not       { background: #ff0000; color: #ffffff; }
 
-.stock.low {
-  color: #ffffff;
-  background: #ff6f00e3;
-}
-
-.stock.not {
-  color: #ffffff;
-  background: #ff0000;
-}
-
+/* ================= BLOODBANK ROW ================= */
 .bloodbank-row {
   display: flex;
   align-items: center;
@@ -221,7 +212,7 @@
   font-size: 14px;
 }
 
-/* Action */
+/* ================= ACTION BUTTON ================= */
 .bloodbank-action {
   display: flex;
   align-items: center;
@@ -240,13 +231,10 @@
   box-shadow: 0 4px 10px rgba(11, 209, 143, 0.31);
 }
 
-.track-btn:hover {
-  transform: translateY(-1px);
-}
-.track-btn:active {
-  transform: translateY(1px);
-}
+.track-btn:hover { transform: translateY(-1px); }
+.track-btn:active { transform: translateY(1px); }
 
+/* ================= BLOODBANK LIST ================= */
 .bloodbank-list {
   display: flex;
   flex-direction: column;
@@ -254,6 +242,7 @@
   width: 60%;
 }
 
+/* ================= BLOODBANK RESPONSIVE ================= */
 @media (max-width: 768px) {
   .bloodbank-content {
     width: 100%;
@@ -264,6 +253,7 @@
     flex-direction: column;
     align-items: flex-start;
   }
+
   .bloodbank-img {
     width: 100%;
     height: auto;
@@ -274,6 +264,7 @@
   }
 }
 
+/* ================= RIGHT SECTION ================= */
 .bloodbank-cont-right {
   display: flex;
   flex-direction: column;
@@ -284,6 +275,7 @@
   align-items: center;
 }
 
+/* ================= LIST + MAP ================= */
 .List-Map {
     display: flex;
     flex-direction: row;
@@ -291,6 +283,8 @@
     align-items: center;
     justify-content: center;
 }
+
+/* ================= MAP ================= */
 .BloodBank-Map {
     margin-top: 0px;
     width: 35%;
@@ -300,25 +294,41 @@
     box-shadow: 0 14px 40px rgba(11, 60, 111, 0.12);
 }
 
+/* ============================================================ */
+/* ================= FOOTER WARNING =========================== */
+/* ============================================================ */
 
-.bfoot{
+.bfoot {
   width: 100%;
-  height: 100px;
   display: flex;
-  align-items: center;
   justify-content: center;
+  margin: 30px 0 40px;
 }
 
-.bloodfoot{
-    width: 400px;
-    border: solid #1f2933 1px;
-    box-shadow: 0 14px 40px rgba(11, 60, 111, 0.12);
+.bloodfoot {
+  width: 90%;
+  max-width: 500px;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  background: linear-gradient(90deg, #ffedc5 0%, #ffeabf 100%);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  font-size: 16px;
+  font-weight: 600;
+  color: #071121;
 }
 
+.bloodfoot b {
+  color: #d32f2f;
+  font-weight: 700;
+}
 
-
-
-
+/* ============================================================ */
+/* ================= HEADER + GROUP =========================== */
+/* ============================================================ */
 
 .head_emerbar{
   display: flex;
@@ -326,6 +336,7 @@
   align-items: center;
 }
 
+/* ================= BLOOD GROUP ================= */
 .blood_group{
   margin-top: 10px;
   width: 570px;
@@ -337,6 +348,7 @@
   background: #1919194e;
   gap: 1px;
 }
+
 .grpbut {
   cursor: pointer;
   padding: 8px;
@@ -352,7 +364,70 @@
   border-bottom-left-radius: 18px;
   border-top-left-radius: 18px;
 }
+
 .o{
   border-bottom-right-radius: 18px;
   border-top-right-radius: 18px;
+}
+
+/* ============================================================ */
+/* ================= IMPROVED BLOOD GROUP ===================== */
+/* ============================================================ */
+
+.blood_group {
+  margin-top: 14px;
+  width: 520px;
+  display: flex;
+  justify-content: center;
+  gap: 1px;
+  /* padding: 10px; */
+  border-radius: 19px;
+  background: #06000069;
+  box-shadow: 0 6px 16px rgba(11, 60, 111, 0.15);
+}
+
+.grpbut {
+  cursor: pointer;
+  padding: 10px;
+  min-width: 64px;
+  font-family: monospace;
+  font-size: 20px;
+  
+  border: 1px solid #dbeafe;
+  background: #ffffff;
+  color: #0b3c6f;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.grpbut:hover {
+  background: #eaf2fb;
+}
+
+.grpbut.active {
+  background: #d32f2f;
+  color: #ffffff;
+  border-color: #d32f2f;
+  box-shadow: 0 4px 12px rgba(211, 47, 47, 0.35);
+}
+
+/* Round ONLY first (A+) and last (O-) buttons */
+
+.blood_group .grpbut:first-child {
+  border-top-left-radius: 19px;
+  border-bottom-left-radius: 19px;
+}
+
+.blood_group .grpbut:last-child {
+  border-top-right-radius: 19px;
+  border-bottom-right-radius: 19px;
+}
+
+
+
+/* ================= WARNING TEXT ================= */
+.warning {
+  margin-top: 24px;
+  text-align: center;
+  color: #132638;
 }
