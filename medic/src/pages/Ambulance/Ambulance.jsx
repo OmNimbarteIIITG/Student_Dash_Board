@@ -155,7 +155,7 @@ function AmbulanceCard({ img, title, dist, eta, hospital }) {
               <span>{dist} away</span>
         </div>
         <div className="amb-action">
-          <button className="track-btn" onClick={() => alert(`Calling Ambulance of ${hospital}`)}>Call</button>
+          <button className="track-btn" onClick={() => alert(`Calling Ambulance of ${hospital}`)}>☎ Call</button>
         </div>
       </div>
     </div>

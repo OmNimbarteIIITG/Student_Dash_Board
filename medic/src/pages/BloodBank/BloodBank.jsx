@@ -39,21 +39,56 @@ export default function FirstAid() {
         {/* ================= Emergency Bar ================= */}
         <div className="main"> 
             
-            <div className="emergency-bar3">
-                <div className="eme3 loc">
-                  <Link to="#" onClick={()=> alert("Choose you location")}>
-                      <img src={location} alt="Location" />
-                      <span>Use Current Location</span>
-                    </Link>
-                </div>
+            <div className="head_emerbar">
+                <div className="emergency-bar3">
+                    <div className="eme3 loc">
+                    <Link to="#" onClick={()=> alert("Choose you location")}>
+                        <img src={location} alt="Location" />
+                        <span>Use Current Location</span>
+                        </Link>
+                    </div>
 
-                <div className="eme3 call loc3">
-                    <a href="tel:112">
-                      <img src={call} alt="Call" />
-                      <span>Emergency Blood Request</span>
-                    </a>
+                    <div className="eme3 call loc3">
+                        <a href="tel:112">
+                        <img src={call} alt="Call" />
+                        <span>Emergency Blood Request</span>
+                        </a>
+                    </div>
                 </div>
+                <div className="blood_group">
+                    <div>
+                      <button className="grpbut a">A+</button>
+                    </div>
 
+                    <div>
+                      <button className="grpbut">A-</button>
+                    </div>
+
+                    <div>
+                      <button className="grpbut">B+</button>
+                    </div>
+
+                    <div>
+                      <button className="grpbut">B-</button>
+                    </div>
+
+                    <div>
+                      <button className="grpbut">AB+</button>
+                    </div>
+
+                    <div>
+                      <button className="grpbut">AB-</button>
+                    </div>
+
+                    <div>
+                      <button className="grpbut">O+</button>
+                    </div>
+
+                    <div>
+                      <button className="grpbut o">O-</button>
+                    </div>
+
+                </div>
             </div>
           {/* ================= Emergency Bar Ends ================= */}
           
@@ -100,7 +135,7 @@ export default function FirstAid() {
                       title="BloodBank Map"
                       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153166!3d-37.81627974202195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d6f5d4e8b4c2!2sFederation%20Square!5e0!3m2!1sen!2sus!4v1614031234567!5m2!1sen!2sus"
                       width="100%"
-                      height="450"
+                      height="400"
                       style={{ border: 0 }}
                       allowFullScreen=""
                       loading="lazy"
@@ -114,12 +149,12 @@ export default function FirstAid() {
     </div>
 
 {/* ====================  Footer  ===================== */}
-
-      <div className="footer">
+    <div className="bfoot">
+      <div className="bloodfoot">
         ⚠️ For critical cases, contact hospitals immediately
       </div>
-
-    {/* ====================  Footer Ends ===================== */}
+    </div>
+{/* ====================  Footer Ends ===================== */}
 
   </div>
 
@@ -169,7 +204,7 @@ const stockText = {
         </div>
 
         <div className="bloodbank-action">
-          <button className="track-btn" onClick={() => alert(`Calling BloodBank of ${hospital}`)}>Call</button>
+          <button className="track-btn" onClick={() => alert(`Calling BloodBank of ${hospital}`)}>☎  Call</button>
         </div>
       </div>
     </div>
